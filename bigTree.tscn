@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://c4nybc078j5jb"]
+
+[ext_resource type="Script" uid="uid://crex5rw58c0dr" path="res://scenes/bigTreee.gd" id="1_erjcd"]
+[ext_resource type="Texture2D" uid="uid://b01b5l8pkrtur" path="res://assets/summer_plains_v1.0_standard/assets.png" id="2_nd0y4"]
+
+[node name="BigTree(StaticBody2D)" type="StaticBody2D"]
+position = Vector2(176, 194)
+script = ExtResource("1_erjcd")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-96, 0)
+texture = ExtResource("2_nd0y4")
+offset = Vector2(9, -77)
+region_enabled = true
+region_rect = Rect2(0, 0, 160, 240)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(-121, -10)
+polygon = PackedVector2Array(13, 11, 11, 11, 8, 11, 5, 14, 3, 16, -2, 16, -6, 20, -9, 21, -12, 23, -15, 24, -16, 26, -16, 27, -13, 27, -11, 26, -9, 27, -6, 27, -3, 27, 0, 24, 2, 26, 5, 25, 7, 25, 9, 26, 12, 26, 13, 26, 15, 26, 17, 26, 20, 28, 23, 28, 27, 28, 30, 26, 34, 24, 36, 25, 39, 25, 42, 25, 46, 25, 49, 25, 55, 25, 53, 22, 49, 22, 45, 20, 41, 15, 38, 12, 37, 10, 31, 10, 27, 11, 22, 11, 17, 11)

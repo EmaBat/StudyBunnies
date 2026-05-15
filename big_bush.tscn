@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://cdhhg2ne7ycor"]
+
+[ext_resource type="Texture2D" uid="uid://b01b5l8pkrtur" path="res://assets/summer_plains_v1.0_standard/assets.png" id="1_mv01g"]
+
+[node name="BigBush" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1, 9)
+texture = ExtResource("1_mv01g")
+offset = Vector2(-1, -9)
+region_enabled = true
+region_rect = Rect2(64, 496, 48, 48)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(0, 1)
+polygon = PackedVector2Array(1, 17, -2, 18, -7, 16, -11, 16, -14, 16, -17, 10, -19, 11, -20, 11, -20, 6, -19, 3, -13, 5, -7, 5, 0, 5, 5, 5, 9, 5, 13, 4, 19, 4, 22, 6, 21, 8, 22, 11, 20, 11, 18, 13, 15, 16, 9, 16, 9, 17, 2, 17)
